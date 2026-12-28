@@ -3,7 +3,7 @@ import { Download, ArrowDown } from "lucide-react";
 
 export default function Hero() {
   return (
-    <section id="home" className="relative overflow-hidden">
+    <section id="home" className="reveal relative overflow-hidden">
       <div className="absolute inset-0 grid-bg opacity-40" />
       <div className="absolute -top-40 -left-40 w-96 h-96 rounded-full bg-electric/20 blur-3xl" />
       <div className="absolute bottom-0 right-0 w-96 h-96 rounded-full bg-pink/10 blur-3xl" />

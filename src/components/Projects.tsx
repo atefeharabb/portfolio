@@ -45,7 +45,7 @@ function ProjectCard({ p, big }: { p: any; big?: boolean }) {
 
 export default function Projects() {
   return (
-    <section id="projects" className="py-20 md:py-28 bg-secondary/30">
+    <section id="projects" className="reveal py-20 md:py-28 bg-secondary/30">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         <div className="mb-10">
           <p className="text-electric text-sm font-medium mb-2">پروژه‌های منتخب</p>

@@ -3,7 +3,7 @@ import { education } from "../data/skills";
 
 export default function Education() {
   return (
-    <section id="education" className="py-20 md:py-28 bg-secondary/30">
+    <section id="education" className="reveal py-20 md:py-28 bg-secondary/30">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         <div className="mb-10">
           <p className="text-electric text-sm font-medium mb-2">تحصیلات</p>

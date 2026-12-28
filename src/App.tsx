@@ -27,7 +27,18 @@ export default function App() {
       const el = document.getElementById(id);
       if (el) obs.observe(el);
     });
-    return () => obs.disconnect();
+
+    const revealObs = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) e.target.classList.add("in");
+        });
+      },
+      { threshold: 0.12 }
+    );
+    document.querySelectorAll(".reveal").forEach((el) => revealObs.observe(el));
+
+    return () => { obs.disconnect(); revealObs.disconnect(); };
   }, []);
   return (
     <div className="min-h-screen bg-deep">

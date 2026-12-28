@@ -1,6 +1,6 @@
 export default function About() {
   return (
-    <section id="about" className="py-20 md:py-28">
+    <section id="about" className="reveal py-20 md:py-28">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         <div className="mb-10">
           <p className="text-electric text-sm font-medium mb-2">درباره من</p>
