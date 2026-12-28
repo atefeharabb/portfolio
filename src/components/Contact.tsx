@@ -1,0 +1,98 @@
+import GitHubIcon from "./GitHubIcon";
+import { useState } from "react";
+import { Mail, Phone, Send, Download } from "lucide-react";
+
+export default function Contact() {
+  const [name, setName] = useState("");
+  const [email, setEmail] = useState("");
+  const [message, setMessage] = useState("");
+
+  const submit = (e: React.FormEvent) => {
+    e.preventDefault();
+    const subject = encodeURIComponent(`پیام از ${name || "وب‌سایت"}`);
+    const body = encodeURIComponent(`نام: ${name}\nایمیل: ${email}\n\n${message}`);
+    window.location.href = `mailto:atefeharabmfa@gmail.com?subject=${subject}&body=${body}`;
+  };
+
+  return (
+    <section id="contact" className="py-20 md:py-28">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6">
+        <div className="mb-10">
+          <p className="text-electric text-sm font-medium mb-2">Let's Work Together</p>
+          <h2 className="section-title">تماس با من</h2>
+          <p className="section-sub">برای همکاری در پروژه‌های دیجیتال، توسعه محصولات نرم‌افزاری و ایده‌های جدید آماده گفت‌وگو هستم.</p>
+        </div>
+
+        <div className="grid md:grid-cols-2 gap-8">
+          <form onSubmit={submit} className="glass rounded-2xl p-6 space-y-4">
+            <div>
+              <label className="text-sm text-muted mb-1 block">نام</label>
+              <input
+                value={name}
+                onChange={(e) => setName(e.target.value)}
+                className="w-full px-4 py-2.5 rounded-xl bg-white/5 border border-white/10 text-white focus:outline-none focus:border-electric"
+                placeholder="نام شما"
+              />
+            </div>
+            <div>
+              <label className="text-sm text-muted mb-1 block">ایمیل</label>
+              <input
+                type="email"
+                value={email}
+                onChange={(e) => setEmail(e.target.value)}
+                className="w-full px-4 py-2.5 rounded-xl bg-white/5 border border-white/10 text-white focus:outline-none focus:border-electric"
+                placeholder="email@example.com"
+              />
+            </div>
+            <div>
+              <label className="text-sm text-muted mb-1 block">پیام</label>
+              <textarea
+                value={message}
+                onChange={(e) => setMessage(e.target.value)}
+                rows={5}
+                className="w-full px-4 py-2.5 rounded-xl bg-white/5 border border-white/10 text-white focus:outline-none focus:border-electric resize-none"
+                placeholder="پیام شما..."
+              />
+            </div>
+            <button type="submit" className="btn-primary w-full">
+              <Send size={18} /> ارسال پیام
+            </button>
+          </form>
+
+          <div className="space-y-4">
+            <a href="mailto:atefeharabmfa@gmail.com" className="glass rounded-2xl p-5 flex items-center gap-4 hover:border-electric/40 transition block">
+              <div className="w-11 h-11 rounded-xl bg-electric/10 flex items-center justify-center text-electric">
+                <Mail size={20} />
+              </div>
+              <div>
+                <div className="text-sm text-muted">ایمیل</div>
+                <div className="font-medium">atefeharabmfa@gmail.com</div>
+              </div>
+            </a>
+            <a href="https://github.com/atefeharabb" target="_blank" rel="noreferrer" className="glass rounded-2xl p-5 flex items-center gap-4 hover:border-electric/40 transition block">
+              <div className="w-11 h-11 rounded-xl bg-electric/10 flex items-center justify-center text-electric">
+                <GitHubIcon size={20} />
+              </div>
+              <div>
+                <div className="text-sm text-muted">GitHub</div>
+                <div className="font-medium">github.com/atefeharabb</div>
+              </div>
+            </a>
+            <div className="glass rounded-2xl p-5 flex items-center gap-4">
+              <div className="w-11 h-11 rounded-xl bg-electric/10 flex items-center justify-center text-electric">
+                <Phone size={20} />
+              </div>
+              <div>
+                <div className="text-sm text-muted">وب‌سایت ولنیکس</div>
+                <div className="font-medium">velnixdigitall.ir</div>
+              </div>
+            </div>
+            <a href="/assets/resume/resume.pdf" download className="btn-outline w-full justify-center">
+              <Download size={18} /> دانلود رزومه
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
