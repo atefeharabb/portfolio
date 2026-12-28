@@ -1,9 +1,11 @@
 export default function About() {
   return (
-    <section id="about" className="reveal py-14 md:py-28">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6">
+    <section id="about" className="reveal relative overflow-hidden py-14 md:py-28 section-tint-mix">
+      <div className="blob w-80 h-80 bg-lightblue/70 -top-16 -left-24" />
+      <div className="blob w-72 h-72 bg-lightpink/80 bottom-0 -right-20" />
+      <div className="relative max-w-6xl mx-auto px-4 sm:px-6">
         <div className="mb-10">
-          <p className="text-electric text-sm font-medium mb-2">درباره من</p>
+          <p className="eyebrow">درباره من</p>
           <h2 className="section-title">ترکیب مدیریت، فناوری و هوش مصنوعی</h2>
           <p className="section-sub">
             دانشجوی مهندسی کامپیوتر، فعال در حوزه فناوری اطلاعات و یکی از اعضای اصلی شکل‌گیری Velnix Digital Solution.
@@ -31,13 +33,13 @@ export default function About() {
 
           <div className="grid grid-cols-2 gap-4">
             {[
-              { label: "مدیریت محصول", value: "Product" },
-              { label: "رهبری تیم", value: "Team" },
-              { label: "توسعه فرانت‌اند", value: "Frontend" },
-              { label: "هوش مصنوعی", value: "AI" },
+              { label: "مدیریت محصول", value: "Product", tint: "card-blue", color: "text-electric" },
+              { label: "رهبری تیم", value: "Team", tint: "card-pink", color: "text-pink" },
+              { label: "توسعه فرانت‌اند", value: "Frontend", tint: "card-pink", color: "text-navy" },
+              { label: "هوش مصنوعی", value: "AI", tint: "card-blue", color: "text-electric" },
             ].map((b) => (
-              <div key={b.label} className="glass rounded-2xl p-5">
-                <div className="text-2xl font-bold text-electric">{b.value}</div>
+              <div key={b.label} className={`${b.tint} rounded-2xl p-5 border border-white shadow-sm`}>
+                <div className={`text-2xl font-bold ${b.color}`}>{b.value}</div>
                 <div className="text-sm text-muted mt-1">{b.label}</div>
               </div>
             ))}

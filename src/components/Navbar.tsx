@@ -29,7 +29,7 @@ export default function Navbar({ active }: { active: string }) {
               key={l.id}
               onClick={() => go(l.id)}
               className={`px-3 py-2 rounded-lg text-sm transition-colors ${
-                active === l.id ? "text-navy bg-navy/5" : "text-muted hover:text-navy"
+                active === l.id ? "text-electric bg-lightblue/70" : "text-muted hover:text-electric hover:bg-lightblue/40"
               }`}
             >
               {l.label}

@@ -3,17 +3,19 @@ import { experience } from "../data/skills";
 
 export default function Experience() {
   return (
-    <section id="experience" className="reveal py-14 md:py-28 bg-secondary/30">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6">
+    <section id="experience" className="reveal relative overflow-hidden py-14 md:py-28 section-tint-pink">
+      <div className="blob w-80 h-80 bg-pink/15 -top-20 right-10" />
+      <div className="blob w-72 h-72 bg-lightblue/80 bottom-0 -left-16" />
+      <div className="relative max-w-6xl mx-auto px-4 sm:px-6">
         <div className="mb-10">
-          <p className="text-electric text-sm font-medium mb-2">سوابق اجرایی</p>
+          <p className="eyebrow-pink">سوابق اجرایی</p>
           <h2 className="section-title">تجربه حرفه‌ای</h2>
         </div>
-        <div className="relative border-r-2 border-borderc pr-6 space-y-8">
+        <div className="relative border-r-2 border-pink/40 pr-6 space-y-8">
           {experience.map((e, i) => (
             <div key={i} className="relative">
-              <span className="absolute -right-[31px] top-1 w-4 h-4 rounded-full bg-electric border-4 border-deep" />
-              <div className="glass rounded-2xl p-6">
+              <span className={`absolute -right-[31px] top-1 w-4 h-4 rounded-full border-4 border-white ${i === 0 ? "bg-pink" : "bg-electric"}`} />
+              <div className="bg-white/90 backdrop-blur rounded-2xl p-6 border border-white shadow-sm">
                 <div className="flex items-start justify-between gap-3 mb-3">
                   <div>
                     <h3 className="font-bold text-lg">{e.role}</h3>

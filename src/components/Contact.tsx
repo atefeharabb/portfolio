@@ -15,22 +15,24 @@ export default function Contact() {
   };
 
   return (
-    <section id="contact" className="reveal py-14 md:py-28">
-      <div className="max-w-6xl mx-auto px-4 sm:px-6">
+    <section id="contact" className="reveal relative overflow-hidden py-14 md:py-28 section-tint-mix">
+      <div className="blob w-96 h-96 bg-electric/15 -top-24 left-1/3" />
+      <div className="blob w-80 h-80 bg-pink/15 bottom-0 -right-20" />
+      <div className="relative max-w-6xl mx-auto px-4 sm:px-6">
         <div className="mb-10">
-          <p className="text-electric text-sm font-medium mb-2">Let's Work Together</p>
+          <p className="eyebrow">Let's Work Together</p>
           <h2 className="section-title">تماس با من</h2>
           <p className="section-sub">برای همکاری در پروژه‌های دیجیتال، توسعه محصولات نرم‌افزاری و ایده‌های جدید آماده گفت‌وگو هستم.</p>
         </div>
 
         <div className="grid md:grid-cols-2 gap-8">
-          <form onSubmit={submit} className="glass rounded-2xl p-6 space-y-4">
+          <form onSubmit={submit} className="bg-white rounded-2xl p-6 space-y-4 border border-lightblue shadow-sm">
             <div>
               <label className="text-sm text-muted mb-1 block">نام</label>
               <input
                 value={name}
                 onChange={(e) => setName(e.target.value)}
-                className="w-full px-4 py-2.5 rounded-xl bg-navy/5 border border-borderc text-navy focus:outline-none focus:border-electric"
+                className="w-full px-4 py-2.5 rounded-xl bg-lightblue/30 border border-borderc text-navy focus:outline-none focus:border-electric focus:bg-white transition"
                 placeholder="نام شما"
               />
             </div>
@@ -40,7 +42,7 @@ export default function Contact() {
                 type="email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                className="w-full px-4 py-2.5 rounded-xl bg-navy/5 border border-borderc text-navy focus:outline-none focus:border-electric"
+                className="w-full px-4 py-2.5 rounded-xl bg-lightblue/30 border border-borderc text-navy focus:outline-none focus:border-electric focus:bg-white transition"
                 placeholder="email@example.com"
               />
             </div>
@@ -50,7 +52,7 @@ export default function Contact() {
                 value={message}
                 onChange={(e) => setMessage(e.target.value)}
                 rows={5}
-                className="w-full px-4 py-2.5 rounded-xl bg-navy/5 border border-borderc text-navy focus:outline-none focus:border-electric resize-none"
+                className="w-full px-4 py-2.5 rounded-xl bg-lightblue/30 border border-borderc text-navy focus:outline-none focus:border-electric focus:bg-white transition resize-none"
                 placeholder="پیام شما..."
               />
             </div>

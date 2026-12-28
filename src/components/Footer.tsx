@@ -3,7 +3,7 @@ import { Mail, Download } from "lucide-react";
 
 export default function Footer() {
   return (
-    <footer className="border-t border-borderc py-10">
+    <footer className="border-t border-lightblue bg-gradient-to-l from-lightblue/50 via-white to-lightpink/50 py-10">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row items-center justify-between gap-4">
         <div className="text-sm text-muted">
           © {new Date().getFullYear()} Atefeh Arab. All rights reserved.
