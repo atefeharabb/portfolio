@@ -18,7 +18,7 @@ function ProjectCard({ p, big }: { p: any; big?: boolean }) {
             </span>
           </>
         )}
-        <span className="absolute top-3 right-3 text-xs px-2 py-1 rounded-md bg-black/50 text-navy backdrop-blur">
+        <span className="absolute top-3 right-3 text-xs px-2 py-1 rounded-md bg-black/50 text-white backdrop-blur">
           {p.category}
         </span>
       </div>
