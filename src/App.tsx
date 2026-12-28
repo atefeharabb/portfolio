@@ -34,9 +34,13 @@ export default function App() {
           if (e.isIntersecting) e.target.classList.add("in");
         });
       },
-      { threshold: 0.12 }
+      { threshold: 0.05, rootMargin: "0px 0px -5% 0px" }
     );
     document.querySelectorAll(".reveal").forEach((el) => revealObs.observe(el));
+    // Fallback: ensure nothing stays invisible if observer misses
+    setTimeout(() => {
+      document.querySelectorAll(".reveal").forEach((el) => el.classList.add("in"));
+    }, 1200);
 
     return () => { obs.disconnect(); revealObs.disconnect(); };
   }, []);

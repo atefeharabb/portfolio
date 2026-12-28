@@ -7,7 +7,7 @@ export default {
         deep: "#08090D",
         secondary: "#10131C",
         electric: "#2563EB",
-        pink: "#EC4899",
+        pink: "#F472B6",
         muted: "#A1A1AA",
       },
       fontFamily: {

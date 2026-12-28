@@ -9,6 +9,8 @@ export type Project = {
   image?: string;
   link?: string;
   github?: string;
+  instagram?: string;
+  email?: string;
   featured?: boolean;
 };
 
@@ -20,6 +22,7 @@ export const featuredProjects: Project[] = [
     desc: "وب‌سایت شرکتی صنایع مس ذوچن — معرفی محصولات و آلیاژهای مس با دسترسی سه‌زبانه فارسی، انگلیسی و ترکی.",
     category: "وب‌سایت شرکتی",
     role: "طراحی و توسعه وب‌سایت",
+    image: "/assets/projects/zouchan.png",
     tech: ["Next.js", "TypeScript", "Tailwind CSS", "Prisma"],
     link: "https://www.zouchan.com/",
     github: "https://github.com/atefeharabb/zochan",
@@ -32,6 +35,7 @@ export const featuredProjects: Project[] = [
     desc: "وب‌سایت کلینیک تخصصی خودروهای هیبریدی — تعمیر، بازسازی باتری، نگهداری و خدمات حرفه‌ای خودرو.",
     category: "وب‌سایت تبلیغاتی",
     role: "طراحی و توسعه وب‌سایت",
+    image: "/assets/projects/milad-hybrid.png",
     tech: ["HTML", "CSS", "JavaScript"],
     link: "https://miladhybrid.com/",
     github: "https://github.com/atefeharabb/milad-hybrid",
@@ -44,8 +48,10 @@ export const featuredProjects: Project[] = [
     desc: "سامانه رزرو آنلاین خدمات زیبایی و پروژه توسعه محصول ولنیکس — پلتفرم نوبت‌دهی آنلاین با پنل ارائه‌دهندگان و پنل مدیریت.",
     category: "پلتفرم وب",
     role: "تحلیل محصول · طراحی تجربه کاربری · توسعه",
+    image: "/assets/projects/velnix.png",
     tech: ["HTML", "CSS", "JavaScript"],
-    link: "https://velnixdigitall.ir",
+    instagram: "https://instagram.com/velnixdigitall",
+    email: "Velnixdigitall@gmail.com",
     github: "https://github.com/atefeharabb/velnix",
     featured: true,
   },
@@ -56,6 +62,7 @@ export const featuredProjects: Project[] = [
     desc: "پلتفرم آموزشی ساخت وب‌سایت با کمک هوش مصنوعی — پیشنهاد قالب، پیش‌نمایش زنده و خروجی HTML یا ZIP.",
     category: "پلتفرم آموزشی",
     role: "ایده‌پردازی · تحلیل · مدیریت محصول",
+    image: "/assets/projects/qadambeqadam.png",
     tech: ["JavaScript", "HTML", "CSS"],
     link: "https://qadam-be-qadam.ir/",
     github: "https://github.com/atefeharabb/qadambeqadam",
@@ -71,6 +78,7 @@ export const otherProjects: Project[] = [
     desc: "فروشگاه آنلاین پوشاک مدرن با طراحی تمیز و تجربه کاربری ساده.",
     category: "فروشگاه آنلاین",
     role: "توسعه وب",
+    image: "/assets/projects/aurelle.png",
     tech: ["HTML", "CSS", "JavaScript"],
     link: "https://atefeharabb.github.io/aurelle/",
     github: "https://github.com/atefeharabb/aurelle",
@@ -82,6 +90,7 @@ export const otherProjects: Project[] = [
     desc: "پلتفرم آنلاین خرید قطعات یدکی خودرو با کاتالوگ سازمان‌یافته و جستجوی آسان.",
     category: "فروشگاه آنلاین",
     role: "توسعه وب",
+    image: "/assets/projects/rahkar-yadak.png",
     tech: ["EJS", "HTML", "CSS", "JavaScript"],
     link: "https://atefeharabb.github.io/rahkar-yadak/",
     github: "https://github.com/atefeharabb/rahkar-yadak",
@@ -93,8 +102,9 @@ export const otherProjects: Project[] = [
     desc: "پلتفرم رزرو آنلاین نوبت برای هنرمندان ناخن — پروفایل، مدیریت نوبت‌ها و گالری کارها.",
     category: "پلتفرم رزرو",
     role: "توسعه وب",
+    image: "/assets/projects/velnixnail.png",
     tech: ["HTML", "CSS", "JavaScript", "PHP", "MySQL"],
-    link: "https://atefeharabb.github.io/velnixnail/",
+    link: "https://velnixdigitall.ir",
     github: "https://github.com/atefeharabb/velnixnail",
   },
   {
@@ -104,6 +114,7 @@ export const otherProjects: Project[] = [
     desc: "پلتفرم خانه هوشمند — مدیریت دستگاه‌ها، کنترل از راه دور و اتوماسیون خانه.",
     category: "پلتفرم IoT",
     role: "توسعه وب",
+    image: "/assets/projects/khane-hoshmand.png",
     tech: ["HTML", "CSS", "JavaScript"],
     link: "https://atefeharabb.github.io/khane-hoshmand/",
     github: "https://github.com/atefeharabb/khane-hoshmand",

@@ -12,6 +12,7 @@ const items: Item[] = [
 export default function Gallery() {
   const [filter, setFilter] = useState<"all" | "logo" | "design">("all");
   const [active, setActive] = useState<number | null>(null);
+  const [showAll, setShowAll] = useState(false);
 
   const filtered = items.filter((it) => filter === "all" || it.group === filter);
 
@@ -37,7 +38,7 @@ export default function Gallery() {
   }, [active, prev, next]);
 
   return (
-    <section id="gallery" className="reveal py-20 md:py-28 bg-secondary/30">
+    <section id="gallery" className="reveal py-14 md:py-28 bg-secondary/30">
       <div className="max-w-6xl mx-auto px-4 sm:px-6">
         <div className="mb-10">
           <p className="text-electric text-sm font-medium mb-2">طراحی‌ها و هویت‌های بصری</p>
@@ -67,10 +68,10 @@ export default function Gallery() {
         </div>
 
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3">
-          {filtered.map((it, idx) => (
+          {(showAll ? filtered : filtered.slice(0, 8)).map((it, idx) => (
             <button
               key={it.src}
-              onClick={() => setActive(idx)}
+              onClick={() => setActive(showAll ? idx : idx)}
               className="group relative aspect-square overflow-hidden rounded-xl bg-secondary border border-white/5 hover:border-electric/40 transition"
             >
               <img src={it.src} alt={it.title} loading="lazy" className="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
@@ -80,6 +81,13 @@ export default function Gallery() {
             </button>
           ))}
         </div>
+        {filtered.length > 8 && !showAll && (
+          <div className="mt-6 text-center">
+            <button onClick={() => setShowAll(true)} className="btn-outline">
+              نمایش همه ({filtered.length})
+            </button>
+          </div>
+        )}
       </div>
 
       {active !== null && (

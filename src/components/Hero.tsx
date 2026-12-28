@@ -58,7 +58,7 @@ export default function Hero() {
               <img
                 src={`${import.meta.env.BASE_URL}assets/portrait/portrait.png`}
                 alt="عاطفه عرب"
-                className="relative w-64 h-80 sm:w-72 sm:h-96 object-cover rounded-3xl border border-white/10 shadow-2xl"
+                className="relative w-64 h-80 sm:w-72 sm:h-96 object-cover rounded-3xl border border-white/10 shadow-2xl animate-float"
                 loading="eager"
               />
             </div>

@@ -9,8 +9,10 @@
     background-color: #08090D;
     color: #FFFFFF;
     -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
   }
   * { box-sizing: border-box; }
+  img { max-width: 100%; }
   ::selection { background: #2563EB; color: #fff; }
 }
 
@@ -24,6 +26,10 @@
   }
   .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
   .reveal.in { opacity: 1; transform: none; }
+  @keyframes floaty { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+  .animate-float { animation: floaty 6s ease-in-out infinite; }
+  @keyframes shimmer { 0% { background-position: -200% 0; } 100% { background-position: 200% 0; } }
+  .shimmer { background: linear-gradient(90deg, transparent, rgba(255,255,255,0.08), transparent); background-size: 200% 100%; animation: shimmer 3s linear infinite; }
   .grid-bg {
     background-image:
       linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
@@ -35,7 +41,7 @@
 @layer components {
   .btn-primary {
     @apply inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl font-semibold text-white transition-all duration-300;
-    background: linear-gradient(135deg, #2563EB, #EC4899);
+    background: linear-gradient(135deg, #2563EB, #F472B6);
   }
   .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 10px 30px -10px rgba(37,99,235,0.6); }
   .btn-outline {
