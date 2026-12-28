@@ -18,7 +18,7 @@ export default function Navbar({ active }: { active: string }) {
     document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
   };
   return (
-    <header className="sticky top-0 z-50 backdrop-blur-md bg-deep/80 border-b border-white/5">
+    <header className="sticky top-0 z-50 backdrop-blur-md bg-white/80 border-b border-slate-200">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
         <a href="#home" onClick={(e) => { e.preventDefault(); go("home"); }} className="font-bold text-lg">
           <span className="text-electric">Atefeh</span> Arab
@@ -29,7 +29,7 @@ export default function Navbar({ active }: { active: string }) {
               key={l.id}
               onClick={() => go(l.id)}
               className={`px-3 py-2 rounded-lg text-sm transition-colors ${
-                active === l.id ? "text-white bg-white/5" : "text-muted hover:text-white"
+                active === l.id ? "text-slate-900 bg-slate-900/5" : "text-muted hover:text-slate-900"
               }`}
             >
               {l.label}
@@ -40,20 +40,20 @@ export default function Navbar({ active }: { active: string }) {
           <a href={`${import.meta.env.BASE_URL}assets/resume/resume.pdf`} download className="hidden sm:inline-flex items-center gap-2 text-sm px-4 py-2 rounded-lg bg-electric/10 text-electric hover:bg-electric/20 transition">
             <Download size={16} /> رزومه
           </a>
-          <button className="md:hidden p-2 text-white" onClick={() => setOpen(!open)} aria-label="menu">
+          <button className="md:hidden p-2 text-slate-900" onClick={() => setOpen(!open)} aria-label="menu">
             {open ? <X size={22} /> : <Menu size={22} />}
           </button>
         </div>
       </div>
       {open && (
-        <div className="md:hidden border-t border-white/5 bg-deep">
+        <div className="md:hidden border-t border-slate-200 bg-deep">
           <div className="px-4 py-3 flex flex-col gap-1">
             {links.map((l) => (
               <button
                 key={l.id}
                 onClick={() => go(l.id)}
                 className={`text-right px-3 py-2 rounded-lg text-sm ${
-                  active === l.id ? "text-white bg-white/5" : "text-muted"
+                  active === l.id ? "text-slate-900 bg-slate-900/5" : "text-muted"
                 }`}
               >
                 {l.label}

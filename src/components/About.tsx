@@ -11,7 +11,7 @@ export default function About() {
         </div>
 
         <div className="grid md:grid-cols-2 gap-10 items-start">
-          <div className="space-y-5 text-white/80 leading-8">
+          <div className="space-y-5 text-slate-700 leading-8">
             <p>
               عاطفه عرب، مدیر توسعه کسب‌وکار ولنیکس، دانشجوی مهندسی کامپیوتر و از اعضای اصلی شکل‌گیری و توسعه Velnix Digital Solution است.
             </p>

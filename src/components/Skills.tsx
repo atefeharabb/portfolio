@@ -14,7 +14,7 @@ export default function Skills() {
               <h3 className="font-bold mb-4 text-electric">{g.title}</h3>
               <div className="flex flex-wrap gap-2">
                 {g.items.map((it) => (
-                  <span key={it.name} className="px-3 py-1.5 rounded-lg bg-white/5 text-sm text-white/90 border border-white/5">
+                  <span key={it.name} className="px-3 py-1.5 rounded-lg bg-slate-900/5 text-sm text-slate-800 border border-slate-200">
                     {it.name}
                     {it.level && <span className="text-muted text-xs mr-1">· {it.level}</span>}
                   </span>

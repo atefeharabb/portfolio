@@ -1,11 +1,11 @@
 export const logos = [
-  "logo-1.png","logo-2.jpeg","logo-3.png","logo-4.png","logo-5.png","logo-6.png",
-  "logo-7.png","logo-8.png","logo-9.png","logo-10.png","logo-11.svg",
+  "logo-1.webp","logo-2.webp","logo-3.webp","logo-4.webp","logo-5.webp","logo-6.webp",
+  "logo-7.webp","logo-8.webp","logo-9.webp","logo-10.webp","logo-11.svg",
 ];
 
 export const designs = [
-  "design-1.jpeg","design-2.jpeg","design-3.jpeg","design-4.jpeg","design-5.jpeg",
-  "design-6.png","design-7.png","design-8.png","design-9.png","design-10.png",
-  "design-11.png","design-12.png","design-13.png","design-14.png","design-15.png",
-  "design-16.png","design-17.jpg","design-18.jpg",
+  "design-1.webp","design-2.webp","design-3.webp","design-4.webp","design-5.webp",
+  "design-6.webp","design-7.webp","design-8.webp","design-9.webp","design-10.webp",
+  "design-11.webp","design-12.webp","design-13.webp","design-14.webp","design-15.webp",
+  "design-16.webp","design-17.webp","design-18.webp",
 ];

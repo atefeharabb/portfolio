@@ -30,7 +30,7 @@ export default function Contact() {
               <input
                 value={name}
                 onChange={(e) => setName(e.target.value)}
-                className="w-full px-4 py-2.5 rounded-xl bg-white/5 border border-white/10 text-white focus:outline-none focus:border-electric"
+                className="w-full px-4 py-2.5 rounded-xl bg-slate-900/5 border border-slate-200 text-slate-900 focus:outline-none focus:border-electric"
                 placeholder="نام شما"
               />
             </div>
@@ -40,7 +40,7 @@ export default function Contact() {
                 type="email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                className="w-full px-4 py-2.5 rounded-xl bg-white/5 border border-white/10 text-white focus:outline-none focus:border-electric"
+                className="w-full px-4 py-2.5 rounded-xl bg-slate-900/5 border border-slate-200 text-slate-900 focus:outline-none focus:border-electric"
                 placeholder="email@example.com"
               />
             </div>
@@ -50,7 +50,7 @@ export default function Contact() {
                 value={message}
                 onChange={(e) => setMessage(e.target.value)}
                 rows={5}
-                className="w-full px-4 py-2.5 rounded-xl bg-white/5 border border-white/10 text-white focus:outline-none focus:border-electric resize-none"
+                className="w-full px-4 py-2.5 rounded-xl bg-slate-900/5 border border-slate-200 text-slate-900 focus:outline-none focus:border-electric resize-none"
                 placeholder="پیام شما..."
               />
             </div>

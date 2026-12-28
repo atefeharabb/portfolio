@@ -9,7 +9,7 @@ export default function Experience() {
           <p className="text-electric text-sm font-medium mb-2">سوابق اجرایی</p>
           <h2 className="section-title">تجربه حرفه‌ای</h2>
         </div>
-        <div className="relative border-r-2 border-white/10 pr-6 space-y-8">
+        <div className="relative border-r-2 border-slate-200 pr-6 space-y-8">
           {experience.map((e, i) => (
             <div key={i} className="relative">
               <span className="absolute -right-[31px] top-1 w-4 h-4 rounded-full bg-electric border-4 border-deep" />
@@ -24,7 +24,7 @@ export default function Experience() {
                 {e.period && <p className="text-xs text-pink mb-3">{e.period}</p>}
                 <ul className="space-y-2">
                   {e.points.map((pt, j) => (
-                    <li key={j} className="text-sm text-white/80 leading-6 flex gap-2">
+                    <li key={j} className="text-sm text-slate-700 leading-6 flex gap-2">
                       <span className="text-electric mt-1.5">•</span>
                       <span>{pt}</span>
                     </li>
