@@ -38,7 +38,7 @@ export default function Hero() {
                 مشاهده پروژه‌ها
                 <ArrowDown size={18} />
               </button>
-              <a href="/assets/resume/resume.pdf" download className="btn-outline">
+              <a href={`${import.meta.env.BASE_URL}assets/resume/resume.pdf`} download className="btn-outline">
                 <Download size={18} /> دانلود رزومه
               </a>
               <a
@@ -56,7 +56,7 @@ export default function Hero() {
             <div className="relative">
               <div className="absolute -inset-4 rounded-3xl bg-gradient-to-br from-electric/40 to-pink/40 blur-2xl" />
               <img
-                src="/assets/portrait/portrait.png"
+                src={`${import.meta.env.BASE_URL}assets/portrait/portrait.png`}
                 alt="عاطفه عرب"
                 className="relative w-64 h-80 sm:w-72 sm:h-96 object-cover rounded-3xl border border-white/10 shadow-2xl"
                 loading="eager"

@@ -5,8 +5,8 @@ import { logos, designs } from "../data/gallery";
 type Item = { src: string; title: string; group: "logo" | "design" };
 
 const items: Item[] = [
-  ...logos.map((f, i) => ({ src: `/assets/logos/${f}`, title: `لوگو ${i + 1}`, group: "logo" as const })),
-  ...designs.map((f, i) => ({ src: `/assets/designs/${f}`, title: `طراحی ${i + 1}`, group: "design" as const })),
+  ...logos.map((f, i) => ({ src: `${import.meta.env.BASE_URL}assets/logos/${f}`, title: `لوگو ${i + 1}`, group: "logo" as const })),
+  ...designs.map((f, i) => ({ src: `${import.meta.env.BASE_URL}assets/designs/${f}`, title: `طراحی ${i + 1}`, group: "design" as const })),
 ];
 
 export default function Gallery() {

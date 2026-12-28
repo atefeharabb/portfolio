@@ -37,7 +37,7 @@ export default function Navbar({ active }: { active: string }) {
           ))}
         </nav>
         <div className="flex items-center gap-2">
-          <a href="/assets/resume/resume.pdf" download className="hidden sm:inline-flex items-center gap-2 text-sm px-4 py-2 rounded-lg bg-electric/10 text-electric hover:bg-electric/20 transition">
+          <a href={`${import.meta.env.BASE_URL}assets/resume/resume.pdf`} download className="hidden sm:inline-flex items-center gap-2 text-sm px-4 py-2 rounded-lg bg-electric/10 text-electric hover:bg-electric/20 transition">
             <Download size={16} /> رزومه
           </a>
           <button className="md:hidden p-2 text-white" onClick={() => setOpen(!open)} aria-label="menu">
@@ -59,7 +59,7 @@ export default function Navbar({ active }: { active: string }) {
                 {l.label}
               </button>
             ))}
-            <a href="/assets/resume/resume.pdf" download className="mt-2 inline-flex items-center justify-center gap-2 text-sm px-4 py-2 rounded-lg bg-electric text-white">
+            <a href={`${import.meta.env.BASE_URL}assets/resume/resume.pdf`} download className="mt-2 inline-flex items-center justify-center gap-2 text-sm px-4 py-2 rounded-lg bg-electric text-white">
               <Download size={16} /> دانلود رزومه
             </a>
           </div>

@@ -15,7 +15,7 @@ export default function Footer() {
           <a href="mailto:atefeharabmfa@gmail.com" className="text-muted hover:text-white transition">
             <Mail size={18} />
           </a>
-          <a href="/assets/resume/resume.pdf" download className="inline-flex items-center gap-2 text-sm text-electric hover:underline">
+          <a href={`${import.meta.env.BASE_URL}assets/resume/resume.pdf`} download className="inline-flex items-center gap-2 text-sm text-electric hover:underline">
             <Download size={16} /> رزومه
           </a>
         </div>

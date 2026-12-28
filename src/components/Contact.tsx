@@ -87,7 +87,7 @@ export default function Contact() {
                 <div className="font-medium">velnixdigitall.ir</div>
               </div>
             </div>
-            <a href="/assets/resume/resume.pdf" download className="btn-outline w-full justify-center">
+            <a href={`${import.meta.env.BASE_URL}assets/resume/resume.pdf`} download className="btn-outline w-full justify-center">
               <Download size={18} /> دانلود رزومه
             </a>
           </div>
