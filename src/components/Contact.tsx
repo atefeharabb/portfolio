@@ -1,6 +1,6 @@
 import GitHubIcon from "./GitHubIcon";
 import { useState } from "react";
-import { Mail, Phone, Send, Download } from "lucide-react";
+import { Mail, Send, Download } from "lucide-react";
 
 export default function Contact() {
   const [name, setName] = useState("");
@@ -30,7 +30,7 @@ export default function Contact() {
               <input
                 value={name}
                 onChange={(e) => setName(e.target.value)}
-                className="w-full px-4 py-2.5 rounded-xl bg-slate-900/5 border border-slate-200 text-slate-900 focus:outline-none focus:border-electric"
+                className="w-full px-4 py-2.5 rounded-xl bg-navy/5 border border-borderc text-navy focus:outline-none focus:border-electric"
                 placeholder="نام شما"
               />
             </div>
@@ -40,7 +40,7 @@ export default function Contact() {
                 type="email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                className="w-full px-4 py-2.5 rounded-xl bg-slate-900/5 border border-slate-200 text-slate-900 focus:outline-none focus:border-electric"
+                className="w-full px-4 py-2.5 rounded-xl bg-navy/5 border border-borderc text-navy focus:outline-none focus:border-electric"
                 placeholder="email@example.com"
               />
             </div>
@@ -50,7 +50,7 @@ export default function Contact() {
                 value={message}
                 onChange={(e) => setMessage(e.target.value)}
                 rows={5}
-                className="w-full px-4 py-2.5 rounded-xl bg-slate-900/5 border border-slate-200 text-slate-900 focus:outline-none focus:border-electric resize-none"
+                className="w-full px-4 py-2.5 rounded-xl bg-navy/5 border border-borderc text-navy focus:outline-none focus:border-electric resize-none"
                 placeholder="پیام شما..."
               />
             </div>
@@ -78,15 +78,15 @@ export default function Contact() {
                 <div className="font-medium">github.com/atefeharabb</div>
               </div>
             </a>
-            <div className="glass rounded-2xl p-5 flex items-center gap-4">
+            <a href="mailto:Velnixdigitall@gmail.com" className="glass rounded-2xl p-5 flex items-center gap-4 hover:border-electric/40 transition block">
               <div className="w-11 h-11 rounded-xl bg-electric/10 flex items-center justify-center text-electric">
-                <Phone size={20} />
+                <Mail size={20} />
               </div>
               <div>
-                <div className="text-sm text-muted">وب‌سایت ولنیکس نیل</div>
-                <div className="font-medium">velnixdigitall.ir</div>
+                <div className="text-sm text-muted">ایمیل ولنیکس</div>
+                <div className="font-medium">Velnixdigitall@gmail.com</div>
               </div>
-            </div>
+            </a>
             <a href="https://instagram.com/velnixdigitall" target="_blank" rel="noreferrer" className="glass rounded-2xl p-5 flex items-center gap-4 hover:border-pink/40 transition block">
               <div className="w-11 h-11 rounded-xl bg-pink/10 flex items-center justify-center text-pink">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>

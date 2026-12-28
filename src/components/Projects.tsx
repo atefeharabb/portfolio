@@ -13,12 +13,12 @@ function ProjectCard({ p, big }: { p: any; big?: boolean }) {
           <>
             <div className="absolute inset-0 grid-bg opacity-30" />
             <div className="absolute -top-10 -right-10 w-40 h-40 rounded-full bg-electric/20 blur-2xl group-hover:bg-electric/30 transition" />
-            <span className="relative text-3xl md:text-4xl font-bold text-slate-300 tracking-widest flex items-center justify-center h-full">
+            <span className="relative text-3xl md:text-4xl font-bold text-muted tracking-widest flex items-center justify-center h-full">
               {p.titleEn?.split(" ")[0] || p.title}
             </span>
           </>
         )}
-        <span className="absolute top-3 right-3 text-xs px-2 py-1 rounded-md bg-black/50 text-slate-900 backdrop-blur">
+        <span className="absolute top-3 right-3 text-xs px-2 py-1 rounded-md bg-black/50 text-navy backdrop-blur">
           {p.category}
         </span>
       </div>
@@ -29,28 +29,28 @@ function ProjectCard({ p, big }: { p: any; big?: boolean }) {
         {p.tech && (
           <div className="flex flex-wrap gap-1.5 mb-4">
             {p.tech.map((t: string) => (
-              <span key={t} className="text-xs px-2 py-0.5 rounded-md bg-slate-900/5 text-muted">{t}</span>
+              <span key={t} className="text-xs px-2 py-0.5 rounded-md bg-navy/5 text-muted">{t}</span>
             ))}
           </div>
         )}
         <div className="flex flex-wrap gap-2 mt-auto">
           {p.link && (
-            <a href={p.link} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 text-sm text-slate-900 hover:text-electric transition">
+            <a href={p.link} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 text-sm text-navy hover:text-electric transition">
               مشاهده وب‌سایت <ExternalLink size={14} />
             </a>
           )}
           {p.github && (
-            <a href={p.github} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 text-sm text-muted hover:text-slate-900 transition">
+            <a href={p.github} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 text-sm text-muted hover:text-navy transition">
               <GitHubIcon size={14} /> سورس کد
             </a>
           )}
           {p.instagram && (
-            <a href={p.instagram} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 text-sm text-pink hover:text-slate-900 transition">
+            <a href={p.instagram} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1.5 text-sm text-pink hover:text-navy transition">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg> اینستاگرام
             </a>
           )}
           {p.email && (
-            <a href={`mailto:${p.email}`} className="inline-flex items-center gap-1.5 text-sm text-muted hover:text-slate-900 transition">
+            <a href={`mailto:${p.email}`} className="inline-flex items-center gap-1.5 text-sm text-muted hover:text-navy transition">
               <Mail size={14} /> ایمیل
             </a>
           )}
@@ -74,7 +74,7 @@ export default function Projects() {
           {featuredProjects.map((p) => <ProjectCard key={p.id} p={p} big />)}
         </div>
 
-        <h3 className="text-xl font-bold mb-5 text-slate-800">سایر پروژه‌ها</h3>
+        <h3 className="text-xl font-bold mb-5 text-navy">سایر پروژه‌ها</h3>
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
           {otherProjects.map((p) => <ProjectCard key={p.id} p={p} />)}
         </div>

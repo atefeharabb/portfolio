@@ -4,11 +4,15 @@ export default {
   theme: {
     extend: {
       colors: {
-        deep: "#FFFFFF",
-        secondary: "#F8FAFC",
+        deep: "#F8FAFC",
+        secondary: "#FFFFFF",
         electric: "#2563EB",
-        pink: "#EC4899",
+        pink: "#F472B6",
+        navy: "#172554",
         muted: "#64748B",
+        lightblue: "#DBEAFE",
+        lightpink: "#FCE7F3",
+        borderc: "#E2E8F0",
       },
       fontFamily: {
         vazir: ["Vazirmatn", "sans-serif"],

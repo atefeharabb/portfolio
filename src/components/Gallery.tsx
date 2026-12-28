@@ -56,7 +56,7 @@ export default function Gallery() {
               key={f.key}
               onClick={() => setFilter(f.key as any)}
               className={`px-4 py-2 rounded-lg text-sm transition ${
-                filter === f.key ? "bg-electric text-white" : "bg-slate-900/5 text-muted hover:text-slate-900"
+                filter === f.key ? "bg-electric text-white" : "bg-navy/5 text-muted hover:text-navy"
               }`}
             >
               {f.label}
@@ -72,7 +72,7 @@ export default function Gallery() {
             <button
               key={it.src}
               onClick={() => setActive(showAll ? idx : idx)}
-              className="group relative aspect-square overflow-hidden rounded-xl bg-secondary border border-slate-200 hover:border-electric/40 transition"
+              className="group relative aspect-square overflow-hidden rounded-xl bg-secondary border border-borderc hover:border-electric/40 transition"
             >
               <img src={it.src} alt={it.title} loading="lazy" className="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent opacity-0 group-hover:opacity-100 transition flex items-end p-3">

@@ -11,7 +11,7 @@ export default function Hero() {
       <div className="relative max-w-6xl mx-auto px-4 sm:px-6 pt-16 pb-20 md:pt-24 md:pb-28">
         <div className="grid md:grid-cols-2 gap-10 items-center">
           <div className="order-2 md:order-1">
-            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-900/5 border border-slate-200 text-xs text-muted mb-6">
+            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-navy/5 border border-borderc text-xs text-muted mb-6">
               <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
               آماده همکاری
             </div>
@@ -20,10 +20,10 @@ export default function Hero() {
             </h1>
             <p className="mt-3 text-lg md:text-xl text-muted font-medium">
               Digital Product &amp; Team Manager
-              <span className="text-slate-400 mx-2">|</span>
+              <span className="text-muted mx-2">|</span>
               AI-Assisted Frontend Developer
             </p>
-            <p className="mt-6 text-base md:text-lg text-slate-700 leading-8 max-w-xl">
+            <p className="mt-6 text-base md:text-lg text-muted leading-8 max-w-xl">
               ایده‌ها را تحلیل می‌کنم، محصولات دیجیتال را طراحی می‌کنم و با کمک فناوری و هوش مصنوعی به واقعیت تبدیلشان می‌کنم.
             </p>
             <p className="mt-2 text-sm text-muted font-en tracking-wide">
@@ -58,7 +58,7 @@ export default function Hero() {
               <img
                 src={`${import.meta.env.BASE_URL}assets/portrait/portrait.webp`}
                 alt="عاطفه عرب"
-                className="relative w-64 h-80 sm:w-72 sm:h-96 object-cover rounded-3xl border border-slate-200 shadow-2xl animate-float"
+                className="relative w-64 h-80 sm:w-72 sm:h-96 object-cover rounded-3xl border border-borderc shadow-2xl animate-float"
                 loading="eager"
               />
             </div>
