@@ -84,18 +84,6 @@ export const otherProjects: Project[] = [
     github: "https://github.com/atefeharabb/aurelle",
   },
   {
-    id: "rahkar-yadak",
-    title: "Rahkar Yadak",
-    titleEn: "Rahkar Yadak",
-    desc: "پلتفرم آنلاین خرید قطعات یدکی خودرو با کاتالوگ سازمان‌یافته و جستجوی آسان.",
-    category: "فروشگاه آنلاین",
-    role: "توسعه وب",
-    image: "/assets/projects/rahkar-yadak.webp",
-    tech: ["EJS", "HTML", "CSS", "JavaScript"],
-    link: "https://atefeharabb.github.io/rahkar-yadak/",
-    github: "https://github.com/atefeharabb/rahkar-yadak",
-  },
-  {
     id: "velnixnail",
     title: "Velnix Nail",
     titleEn: "Velnix Nail",
